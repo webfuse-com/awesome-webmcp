@@ -156,6 +156,7 @@ From the [webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) repo:
 - [WebMCP Today](https://webmcp.today/) - Open-source package registry for discovering site-specific WebMCP packages and installing them with per-site install commands. [GitHub](https://github.com/robertn702/webmcp-today).
 - [WebMCP Explorer by Corsen AI](https://chromewebstore.google.com/detail/webmcp-explorer/pccddgfopjiggjhhlgndlghimbdndjef) - Chrome Web Store extension to discover, run and security-review the WebMCP tools a page registers, with Playwright and SARIF exports and an optional approval-gated local MCP bridge ([source](https://github.com/CorsenAI/webmcp-explorer)).
 - [WebMCP Scanner by Corsen AI](https://webmcp.corsen.ai/) - Online audit of the WebMCP contracts one public page exposes at initial load, with prompt-injection and schema findings, proposed fixes and SARIF export; it never calls a tool.
+- [WebAIAssist](https://chromewebstore.google.com/detail/webaiassist/mekikidmpikblfalilhckiadncbjfppi) - Open-source Chrome side-panel assistant that answers questions with the WebMCP tools of the open page, using a model that runs in the browser (Chrome's built-in model, or llama.cpp on WebGPU or WebAssembly) or a chat endpoint the user sets. Reads every tool against nine written rules and asks before each call by default. [GitHub](https://github.com/andreibesleaga/webaiassist).
 
 ---
 
