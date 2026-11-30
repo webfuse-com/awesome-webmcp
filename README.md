@@ -156,6 +156,7 @@ From the [webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) repo:
 - [WebMCP Today](https://webmcp.today/) - Open-source package registry for discovering site-specific WebMCP packages and installing them with per-site install commands. [GitHub](https://github.com/robertn702/webmcp-today).
 - [WebMCP Explorer by Corsen AI](https://chromewebstore.google.com/detail/webmcp-explorer/pccddgfopjiggjhhlgndlghimbdndjef) - Chrome Web Store extension to discover, run and security-review the WebMCP tools a page registers, with Playwright and SARIF exports and an optional approval-gated local MCP bridge ([source](https://github.com/CorsenAI/webmcp-explorer)).
 - [WebMCP Scanner by Corsen AI](https://webmcp.corsen.ai/) - Online audit of the WebMCP contracts one public page exposes at initial load, with prompt-injection and schema findings, proposed fixes and SARIF export; it never calls a tool.
+- [WebMCP Gate](https://github.com/hon2be/webmcp-gate) - Local relay and small client that let agents such as Claude Code and Codex use the tools a logged-in page registers with a WebMCP-shaped registerTool, with a per-session pairing code and approval kept in the page; no browser extension.
 
 ---
 
