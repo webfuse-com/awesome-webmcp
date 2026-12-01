@@ -120,6 +120,7 @@ From the [webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) repo:
 - [Fuzz Puppy Text-Based Video Editor](https://www.fuzzpuppy.com/text-based-video-editor) - Edit video by editing its transcript. Use a WebMCP-compatible AI assistant to cut unwanted speech, remove filler words, shorten pauses, add captions, and export the finished video. 
 - [isainative.dev](https://isainative.dev/) - Scores a public GitHub repository for AI-coding readiness, auditing the codebase rather than the live site. Ships a declarative scan form alongside imperative tool registration.
 - [Shoe Store](https://andreinwald.github.io/webmcp-demo) - React e-commerce storefront with full WebMCP integration.
+- [TypeMatchup](https://www.typematchup.org/) - Pokémon calculator with three read-only browser tools. Pass an attacking type and one or two defending types to get the damage multiplier, or ask for all weaknesses, resistances and immunities of a type pair.
 - [WebMCP Blackjack](https://webmcp-blackjack.heejae.dev) - Multi-agent blackjack game.
 - [Excalidraw + WebMCP](https://shidh.in/demo/webmcp-excalidraw) - Diagram generation driven by AI agents.
 - [Architecture Flow Builder](https://webmcp-flow.vercel.app) - Visual architecture diagramming with agent assistance.
