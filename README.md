@@ -96,6 +96,7 @@ The official companion library suite for WebMCP.
 - [webmcp-tour](https://github.com/fboldo/webmcp-tour) - Guided tours for AI agents via WebMCP: one script tag, and any agent can highlight and explain your app's controls. Registers four tools (`tour_show_step`, `tour_list_targets`, `tour_dismiss`, `tour_wait_for_interaction`), zero dependencies, works with no setup or with declared targets and pages. npm `webmcp-tour`, [docs](https://fboldo.github.io/webmcp-tour/) · [live demo](https://fboldo.github.io/webmcp-tour/demo/).
 - [WebMCP Widget Library](https://webmcp.dev) - One-line `<script>` tag for quick demos and prototyping. [GitHub](https://github.com/jasonjmcghee/WebMCP).
 - [WebMCPlet](https://github.com/awesomeopen/awesome-open/tree/main/webmcplet) - MIT-licensed, dependency-free script that gives a curated list read-only WebMCP tools (`list_sections`, `list_find`, `list_get`) and a search panel on the list's own page, from one generated JSON file. Includes an importer for `- [name](url) - description` READMEs; adopters copy the files, nothing is published to a package registry. [Changelog](https://github.com/awesomeopen/awesome-open/blob/main/webmcplet/CHANGELOG.md).
+- [webmcp-settle](https://github.com/Axelima/webmcp-settle) - MIT-licensed library and read-only CLI probe that waits for a page's WebMCP tools to finish registering, so a navigation tool can answer only once the new page and its tools are present.
 
 ---
 
