@@ -67,6 +67,7 @@
 - [MCP-B Tutorials](https://docs.mcp-b.ai/tutorials) - Best practical series: vanilla HTML, React (`useWebMCP` hook), native Chrome preview, desktop agent relay.
 - [Codely: What is WebMCP and How to Use It](https://codely.com/en/blog/what-is-webmcp-and-how-to-use-it) - Excellent declarative + imperative breakdown with real-site examples.
 - [BetterStack Complete Guide](https://betterstack.com/community/guides/ai/webmcp-ai-web/) - Deep dive with a flight-booking example app.
+- [WebMCP in Angular: Tools from Providers and Signal Forms](https://agentic.schule/en/blog/2026-10-webmcp-angular) - Angular 22's experimental WebMCP support in practice: tools as providers, lifetime bound to the injector, and a Signal Form turned into a tool with a single option.
 - [MCP-B How-To Guides](https://docs.mcp-b.ai/how-to) - Adoption strategies, existing app integration, runtimes (native vs polyfill vs global).
 
 - [WebMCP action examples](https://github.com/raghav453/webmcp-action-examples) - Runnable JavaScript examples with validated fictional-data handlers, human-reviewed local drafts, lifecycle cleanup, automated tests and explicit native/polyfill compatibility notes.
