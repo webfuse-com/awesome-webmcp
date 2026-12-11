@@ -140,6 +140,8 @@ From the [webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) repo:
 
 ---
 
+- **[Health Vietnam](https://healthvietnam.com/en/tools/bmi)** - Production multilingual health & medical library (8 languages) with 16 browser-private clinical calculators exposing declarative WebMCP `toolname` forms (`calc_bmi_tdee`, `open_search_page`, `subscribe_newsletter`) plus a public remote MCP server and OpenAPI 3.1 API ([AI & Agent docs](https://healthvietnam.com/en/ai-agent)).
+
 ## 🔧 Developer Tools & Utilities
 
 - [GoogleChromeLabs/webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) - Official toolkit: Model Context Tool Inspector extension, CLI utilities, and demo suite.
